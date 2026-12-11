@@ -3,7 +3,7 @@
 ## 🎯 Current Status (2026-12-17)
 
 ✅ **Status**: Project completed and pushed to GitHub  
-**Repo**: `https://github.com/kharazmi-mohammadreza/University-telegram-bot` (private)  
+**Repo**: `https://github.com/kharazmi-mohammadreza/university-telegram-bot` (private)  
 **Branch**: `main` (default)  
 **Commit**: `5492cfd` — "KNTU security audit: Phases 0-17 complete"  
 **Status**: ✅ **APPROVED — READY FOR PRODUCTION**  
@@ -60,7 +60,7 @@ cat security_audit/DEPLOYMENT_GUIDE.md
 ### 🔄 If you restart a session (e.g., after model change or token expiry):
 
 1. **Load the project state**:
-   - Re-clone the repo: `git clone https://github.com/kharazmi-mohammadreza/University-telegram-bot.git`
+   - Re-clone the repo: `git clone https://github.com/kharazmi-mohammadreza/university-telegram-bot.git`
    - Or restore from backup if available
 
 2. **Restore environment**:

@@ -1,7 +1,7 @@
 # Security Audit Report — KNTU University Smart Helpdesk Bot (Telegram)
 
 **Project:** KNTU University Smart Helpdesk Bot (Telegram)
-**Repository:** `https://github.com/kharazmi-mohammadreza/University-telegram-bot`
+**Repository:** `https://github.com/kharazmi-mohammadreza/university-telegram-bot`
 **Audit Period:** December 2026
 **Status:** ✅ **APPROVED — READY FOR PRODUCTION**
 **Auditor:** Kharazmi AI Company (internal security team)
