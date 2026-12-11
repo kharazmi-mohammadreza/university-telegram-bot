@@ -1,7 +1,7 @@
 # SECURITY HARDENING CHECKLIST — Production Readiness
 
 **Status:** Complete (Phase 11 verification)
-**Audit scope:** KNTU Smart Helpdesk Bot
+**Audit scope:** University Smart Helpdesk Bot
 
 ## Fixed Findings (Phase 10)
 

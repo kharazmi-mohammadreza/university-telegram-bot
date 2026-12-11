@@ -2,8 +2,8 @@
 
 # 🎓 University Smart Helpdesk Bot — ربات هوشمند پشتیبانی دانشگاه
 
-**ربات پاسخگو و محاسبه‌گر حقوق برای اعضای هیئت علمی و کارمندان دانشگاه خواجه نصیرالدین طوسی**
-*Salary & FAQ assistant for KNTU faculty and staff — built on Telegram*
+**ربات پاسخگو و محاسبه‌گر حقوق برای اعضای هیئت علمی و کارمندان دانشگاه**
+*Salary & FAQ assistant for University faculty and staff — built on Telegram*
 
 [![Python](https://img.shields.io/badge/python-3.12-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![aiogram](https://img.shields.io/badge/aiogram-3.31-2C5BB4?logo=telegram&logoColor=white)](https://docs.aiogram.dev/)
@@ -19,7 +19,7 @@
 ## 🇮🇷 فارسی
 
 ### معرفی
-ربات **University Smart Helpdesk** یک دستیار هوشمند پیام‌رسان **تلگرام** برای دانشگاه صنعتی خواجه نصیرالدین طوسی است. این ربات حقوق و مزایای **اعضای غیرهیئت علمی (کارمندان)** و **اعضای هیئت علمی** را بر اساس فرمول مصوب محاسبه می‌کند و به سوالات متداول پاسخ می‌دهد.
+ربات **University Smart Helpdesk** یک دستیار هوشمند پیام‌رسان **تلگرام** برای دانشگاه است. این ربات حقوق و مزایای **اعضای غیرهیئت علمی (کارمندان)** و **اعضای هیئت علمی** را بر اساس فرمول مصوب محاسبه می‌کند و به سوالات متداول پاسخ می‌دهد.
 
 > ساخته‌شده با [aiogram 3](https://docs.aiogram.dev/) و سازگار با API تلگرام (`https://api.telegram.org`).
 
@@ -76,7 +76,7 @@ DATABASE_ENCRYPTION_KEY=      # کلید Fernet برای رمزنگاری دیت
 
 ### 🗂 ساختار پروژه
 ```
-KNTU-bot/
+university-bot/
 ├── app/
 │   ├── main.py                 # نقطه ورود ربات
 │   ├── config.py               # تنظیمات محیطی
@@ -126,7 +126,7 @@ KNTU-bot/
 ## 🇬🇧 English
 
 ### Overview
-**University Smart Helpdesk** is an intelligent **Telegram** bot for Khajeh Nasir Toosi University of Technology (KNTU). It computes salary & benefits for **non-faculty staff** and **faculty members** per the approved formula, and answers common questions.
+**University Smart Helpdesk** is an intelligent **Telegram** bot for University. It computes salary & benefits for **non-faculty staff** and **faculty members** per the approved formula, and answers common questions.
 
 > Built with [aiogram 3](https://docs.aiogram.dev/), compatible with the Telegram Bot API (`https://api.telegram.org`).
 

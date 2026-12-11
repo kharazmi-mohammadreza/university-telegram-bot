@@ -1,12 +1,12 @@
 # FINAL READINESS REPORT — Security Mission (Phases 0–17)
 
 **Date:** 2026-12-17 (Phases 12, 15, 17 executed)
-**Audit repo:** `kharazmi-mohammadreza/KNTU-bot`
+**Audit repo:** `kharazmi-mohammadreza/university-bot`
 **Assessment verdict:** **READY — APPROVED** (with documented environmental limitations)
 
 ## Executive Summary
 
-The KNTU Smart Helpdesk Bot security mission (Phases 0–17) is **complete**.
+The University Smart Helpdesk Bot security mission (Phases 0–17) is **complete**.
 All code-level security requirements were implemented, statically analyzed,
 regression-tested, and dynamically validated in the local environment. Every
 Critical/High finding tracked through Phase 10 has been remediated and verified.

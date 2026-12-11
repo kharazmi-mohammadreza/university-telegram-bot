@@ -1,7 +1,7 @@
-# AGENTS.md — KNTU University Bot Security Audit Project
+# AGENTS.md — University Bot Security Audit Project
 
 ## Project Overview
-This is the KNTU University Smart Helpdesk Bot (Telegram). It calculates salary/benefits for university staff and faculty members, provides FAQ answers, and handles question workflows. Built with aiogram 3, SQLite, Python 3.12.
+This is the University Smart Helpdesk Bot (Telegram). It calculates salary/benefits for university staff and faculty members, provides FAQ answers, and handles question workflows. Built with aiogram 3, SQLite, Python 3.12.
 
 ## Security Mission — Phases 0–17 COMPLETE
 All security requirements implemented, tested, and documented. Status: **APPROVED — READY FOR PRODUCTION**.

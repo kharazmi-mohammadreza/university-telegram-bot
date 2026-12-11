@@ -10,7 +10,7 @@ All phases 0–17 complete. Final report issued with APPROVED verdict.
 Operator actions before production: (1) set `DATABASE_ENCRYPTION_KEY` in `.env`, (2) `git push origin main` for incremental updates, (3) run bot once (`python -m app.main`) to verify live Telegram connectivity.
 
 ## GitHub Push Status:
-- **Repository:** `kharazmi-mohammadreza/KNTU-bot` (private)
+- **Repository:** `kharazmi-mohammadreza/university-bot` (private)
 - **Created via:** GitHub REST API (`POST /user/repos`)
 - **First push:** `git push --force origin main` → commit `5492cfd` (Phases 0–17)
 - **Latest commit:** `ca11eb5` — bilingual README, HANDOFF.md, GitHub Actions CI

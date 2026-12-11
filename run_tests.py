@@ -1,4 +1,4 @@
-"""Single-command test runner for the KNTU security-audit test suite.
+"""Single-command test runner for the University security-audit test suite.
 
 Discovers every ``tests/test_*.py`` module, imports it, and runs every
 top-level ``test_*`` function (sync or async). Prints a compact PASS/FAIL
@@ -62,7 +62,7 @@ def _run_one(module_name: str) -> Tuple[int, int, str]:
 
 def main() -> int:
     total_passed = total_failed = 0
-    report_lines = ["KNTU Security-Audit Test Runner", "=" * 50]
+    report_lines = ["University Security-Audit Test Runner", "=" * 50]
 
     for module_name, _ in _discover_modules():
         p, f, text = _run_one(module_name)

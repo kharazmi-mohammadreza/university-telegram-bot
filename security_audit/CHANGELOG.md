@@ -71,7 +71,7 @@ Record every change made to the project during the security mission. Each entry 
 ### Phase 4 — No Code Changes
 |- Inspected git history for secrets: .env never committed directly; but RAR blobs (85a3868) contain .env with live BOT_TOKEN → SEC-09 CONFIRMED.
 |- Extracted .env from on-disk RAR archives: BOT_TOKEN non-empty, ADMIN_IDS empty in this archive.
-|- Listed all files ever committed: includes RAG/KNTU-bot1.rar, KNTU-bot2.rar, KNTU-bot.rar (removed in 57d2016 but blobs persist).
+|- Listed all files ever committed: includes RAG/university-bot1.rar, university-bot2.rar, university-bot.rar (removed in 57d2016 but blobs persist).
 |- RAR archive contents: all 4 archives contain .env (BOT_TOKEN), app.log, helpdesk.db (PII) — SEC-09 + PII confirmed.
 |- Dependency pinning audit: requirements.txt uses `>=` with no upper bounds or hash pinning → SEC-10 CONFIRMED.
 |- Created evidence files: git-history-files.txt, rar-contents.txt, requirements-pinning.txt in security_audit/EVIDENCE/.

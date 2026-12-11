@@ -1,6 +1,6 @@
 # PHASE 11 — DEPLOYMENT GUIDE
 
-**Target:** KNTU Smart Helpdesk Bot (Telegram Bot)
+**Target:** University Smart Helpdesk Bot (Telegram Bot)
 **Status:** Complete (as of Phase 11 verification run on 2026-12-10)
 
 ## Purpose

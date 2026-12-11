@@ -1,11 +1,11 @@
-# 📋 HANDOFF.md — KNTU University Smart Helpdesk Bot (Telegram)
+# 📋 HANDOFF.md — University Smart Helpdesk Bot (Telegram)
 
 ## 🎯 Current Status (2026-12-17)
 
 ✅ **Status**: Project completed and pushed to GitHub  
 **Repo**: `https://github.com/kharazmi-mohammadreza/university-telegram-bot` (private)  
 **Branch**: `main` (default)  
-**Commit**: `5492cfd` — "KNTU security audit: Phases 0-17 complete"  
+**Commit**: `5492cfd` — "University security audit: Phases 0-17 complete"  
 **Status**: ✅ **APPROVED — READY FOR PRODUCTION**  
 **Last verification**: `python run_tests.py` → 25/25 PASS, Bandit 0 findings
 

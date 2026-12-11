@@ -1,7 +1,7 @@
-# MASTER_PLAN.md — Security Audit Mission for KNTU Smart Helpdesk Bot
+# MASTER_PLAN.md — Security Audit Mission for University Smart Helpdesk Bot
 
 ## Overview
-This document outlines the complete security audit mission for the KNTU Smart Helpdesk Bot (Telegram Bot). The mission is phased, incremental, and aims to transform the existing project into a secure, auditable product without rewriting the codebase.
+This document outlines the complete security audit mission for the University Smart Helpdesk Bot (Telegram Bot). The mission is phased, incremental, and aims to transform the existing project into a secure, auditable product without rewriting the codebase.
 
 ## Mission Philosophy
 - **Minimal Changes, Maximum Security**: Only modify files essential for security fixes.

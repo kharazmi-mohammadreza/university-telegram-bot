@@ -3,7 +3,7 @@
 ## Mission Phase: Phase 1
 **Status:** In Progress  
 **Date:** 2026-12-05 (Iran Standard Time, UTC+03:30)  
-**Product:** KNTU Smart Helpdesk Bot (Telegram Bot)  
+**Product:** University Smart Helpdesk Bot (Telegram Bot)  
 **Environment:** Local-only, Windows, Python 3.10+, aiogram 3.x, SQLite (local file), long-polling
 
 ---

@@ -1,1 +1,1 @@
-# University Smart Helpdesk - KNTU Bot application package
+# University Smart Helpdesk - University Bot application package

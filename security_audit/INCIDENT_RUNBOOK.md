@@ -3,7 +3,7 @@
 **Status:** Draft (Phase 11)
 
 ## Purpose
-Operational response procedures for security incidents observed in the KNTU
+Operational response procedures for security incidents observed in the University
 Smart Helpdesk Bot.
 
 ## Scenarios

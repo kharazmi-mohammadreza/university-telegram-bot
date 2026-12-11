@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Backup script for KNTU Smart Helpdesk Bot (SEC-14).
+"""Backup script for University Smart Helpdesk Bot (SEC-14).
 
 Creates a timestamped backup of:
   - .env (environment configuration)

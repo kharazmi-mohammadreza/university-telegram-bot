@@ -208,7 +208,7 @@ Transports differ — findings apply to the app's input-handling logic, not to t
 | ZAP-01 | Medium | Missing Anti-clickjacking Header (`X-Frame-Options`) | `/` | `param=x-frame-options` |
 | ZAP-02 | Medium | Content Security Policy (CSP) Header Not Set | `/` | — |
 | ZAP-03 | Medium | Absence of Anti-CSRF Tokens | `/` (POST `/api/question` form) | `<form method="post" action="/api/question">` |
-| ZAP-04 | Low | Server Leaks Version Information ("Server" header) | `/`, `/api/health`, `/api/faq`, `/api/question`, `/api/question/<id>` | `Server: KNTU-Lab/1.0` |
+| ZAP-04 | Low | Server Leaks Version Information ("Server" header) | `/`, `/api/health`, `/api/faq`, `/api/question`, `/api/question/<id>` | `Server: University-Lab/1.0` |
 | ZAP-05 | Informational | Information Disclosure — Sensitive Information in URL | `/api/question/ABCD1234?user_id=10001` | `param=user_id` |
 | ZAP-06 | Informational | User Agent Fuzzer (11×) | `POST /api/question` | `Header User-Agent` |
 
