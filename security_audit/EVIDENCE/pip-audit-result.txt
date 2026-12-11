@@ -1,0 +1,6 @@
+pip-audit (pip_audit 2.10.1) run on requirements.txt
+Command: python3 -m pip_audit -r requirements.txt
+Result: No known vulnerabilities found
+Exit code: 0
+Date: 2026-12-05 19:10 UTC
+Scope: dependencies listed in requirements.txt only (aiogram, python-dotenv, python-dateutil, aiosqlite, openpyxl, python-docx)

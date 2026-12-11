@@ -1,0 +1,10 @@
+# Dependency pinning audit — requirements.txt
+# Date: Sat, Dec  5, 2026  7:28:28 PM
+
+aiogram>=3.4.0
+aiosqlite>=0.20.0
+python-dotenv>=1.0.0
+python-docx>=1.1.0
+openpyxl>=3.1.0
+
+# All entries use '>=' with no upper bound and no hash pinning

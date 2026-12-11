@@ -1,0 +1,36 @@
+# Environment / secrets
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local data / runtime
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+result.csv
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large/binary artifacts (keep repo clean)
+RAG/*.rar
+RAG/*.doc
+RAG/*.docx
+RAG/*.xlsx
+# Keep structured FAQ data in repo
+!RAG/faq_structured.json
