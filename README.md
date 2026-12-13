@@ -41,8 +41,10 @@ cd university-telegram-bot
 
 # 2) محیط مجازی
 python -m venv .venv
-# ویندوز:
-.venv\Scripts\activate
+# ویندوز (PowerShell):
+.\.venv\Scripts\Activate.ps1
+# ویندوز (Command Prompt):
+.venv\Scripts\activate.bat
 # لینوکس/مک:
 source .venv/bin/activate
 
@@ -144,7 +146,13 @@ university-bot/
 ```bash
 git clone https://github.com/kharazmi-mohammadreza/university-telegram-bot.git
 cd university-telegram-bot
-python -m venv .venv && .venv\Scripts\activate    # Windows
+python -m venv .venv
+# Windows (PowerShell):
+.\.venv\Scripts\Activate.ps1
+# Windows (Command Prompt):
+.venv\Scripts\activate.bat
+# Linux/macOS:
+source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env                                # set BOT_TOKEN
 python seed_faq.py                                  # optional
@@ -200,5 +208,5 @@ Distributed under the **MIT** License — see [`LICENSE`](LICENSE).
 ---
 
 <p align="center">
-  <sub>Built by <b>Mohammadreza Kharazmi</b> — <a href="https://github.com/kharazmi-mohammadreza">XWORAZMI</a> · AI Specialist · AI-Assisted Software Development · Cybersecurity &amp; Network Security</sub>
+  <sub>Built by <b>Mohammadreza Kharazmi</b> — <a href="https://github.com/kharazmi-mohammadreza">XWORAZMI</a> · AI-Assisted Software Development · Python · AI Systems · Security Learning</sub>
 </p>
