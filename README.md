@@ -26,7 +26,7 @@
 ### ✨ امکانات
 | امکان | توضیح |
 |------|-------|
-| 🧮 **محاسبه حقوق کارمندان** | مدرک، مرحله (مقدماتی/مهارتی/رتبه ۱–۳/ممتاز)، پایه و فرمول مصوب |
+| 🧮 **محاسبات کارکنان** | جریان محاسباتی قابل پیکربندی با پارامترهای نمونه |
 | 🎓 **محاسبه حقوق هیئت علمی** | جریان محاسبه اختصاصی اعضای هیئت علمی |
 | 💬 **سوالات متداول (FAQ)** | پاسخ خودکار به پرسش‌های رایج از بانک داده ساختاریافته |
 | 📝 **ثبت سوال** | ارسال پرسش به کارشناس با شماره پیگیری |
@@ -135,7 +135,7 @@ university-bot/
 ### ✨ Features
 | Feature | Description |
 |---------|-------------|
-| 🧮 **Staff salary** | Degree, stage (probationary/skilled/rank 1–3/excellent), base & approved formula |
+| 🧮 **Staff calculations** | Configurable calculation workflow with sample parameters |
 | 🎓 **Faculty salary** | Dedicated calculation flow for faculty members |
 | 💬 **FAQ** | Auto-answers common questions from structured data |
 | 📝 **Submit question** | Send a question to an expert with a tracking ID |
@@ -187,9 +187,9 @@ See [`SECURITY_REPORT.md`](security_audit/SECURITY_REPORT.md), [`FINAL_READINESS
 ---
 
 ## 🧮 Salary Calculation / محاسبه حقوق
-The bot implements a configurable salary calculation engine for university staff and faculty, based on approved institutional rules and formulas. The specific calculation parameters and coefficients are maintained in the RAG data files and are not reproduced here.
+The bot includes a configurable calculation engine. Its sample parameters are not an official payroll source and must be independently validated before any real-world use. Do not publish institution-specific rules or source spreadsheets without explicit authorization.
 
-محاسبات حقوق و مزایا بر اساس فرمول‌های مصوب دانشگاه انجام می‌شود؛ ضرایب و پارامترهای محاسباتی در فایل‌های داده RAG نگهداری می‌شوند.
+این پروژه یک موتور محاسباتی قابل پیکربندی دارد. پارامترهای نمونه، مرجع رسمی پرداخت حقوق نیستند و پیش از هر استفاده واقعی باید مستقلاً اعتبارسنجی شوند. قواعد داخلی یا فایل‌های منبع سازمانی را بدون مجوز صریح منتشر نکنید.
 
 ## ⚠️ Disclaimer / سلب مسئولیت
 اعداد محاسبه‌شده **تخمینی** است و ممکن است با احکام واقعی تفاوت داشته باشد. برای اطلاعات قطعی به امور اداری/مالی دانشگاه مراجعه کنید.
