@@ -60,7 +60,7 @@ This report documents a comprehensive security audit of the University Smart Hel
 
 | Test Suite | Tests | Result | Evidence |
 |------------|-------|--------|----------|
-| **Security test suite** | 25 | ✅ **25/25 PASS** | `run_tests.py` |
+| **Security test suite** | 22 test functions | ⚠️ README reports 22/22; execution was not rerun in this review | 7 current test modules; inspect latest runner output before relying on the result |
 | **SEC-11 DB encryption** | 1 (integration) | ✅ PASS | `tests/test_sec11_db_integration.py` |
 | **Local dynamic tests (Phase 12)** | 5 | ✅ **5/5 PASS** | `phase12_dynamic_test_v3.py` |
 | **OWASP ZAP 2.17.1 Active Scan** | 21 alerts | ✅ **0 High, 0 Critical** | `security_audit/EVIDENCE/zap/` |
@@ -151,7 +151,7 @@ This report documents a comprehensive security audit of the University Smart Hel
 1. **Semgrep / pip-audit not installed locally** → No external second-opinion static scans. Bandit and real OWASP ZAP 2.17.1 dynamic scanning were both executed against the app logic.
 2. **Admin callback handlers (SEC-12/13, R-11)** — Out of scope; admin panel callback path remains unimplemented.
 3. **`DATABASE_ENCRYPTION_KEY` must be set in `.env`** for SEC-11 to be active; otherwise encryption is a documented no-op (graceful degradation).
-4. **Git remote not pushed** since `git filter-repo` history rewrite — a `git push --force origin main` is required to clean GitHub (destructive; requires user confirmation).
+4. **Remote history status is unverified.** Do not force-push. Back up the repository, compare local and remote refs, inspect reachable objects, and obtain explicit owner approval before any history rewrite.
 5. **Production runtime not exercised** — Only unit/integration/dynamic module tests; the live bot against the Telegram API was not run in this session.
 
 ---
@@ -159,7 +159,7 @@ This report documents a comprehensive security audit of the University Smart Hel
 ## Verification Commands
 
 ```bash
-# Run all security tests (25/25 expected PASS)
+# Run all security tests (22/22 (reported; not rerun in this review) expected PASS)
 python run_tests.py
 
 # Static analysis with Bandit
@@ -196,12 +196,12 @@ All mandatory in-scope security requirements have been implemented, tested (stat
 
 - **No SQL injection, command injection, XSS, or auth bypass vulnerabilities**
 - **Defense-in-depth:** allowlist validation, parameterized queries, encryption at rest, PII redaction, rate limiting, persistent state
-- **Real evidence:** Bandit 0 findings, 25/25 tests passing, OWASP ZAP active scan with 0 High/Critical findings
+- **Real evidence:** Bandit 0 findings, 22/22 (reported; not rerun in this review) tests passing, OWASP ZAP active scan with 0 High/Critical findings
 
-Residual items are documented limitations, not defects. The bot is ready for production deployment following the deployment guide.
+Residual items include deferred admin callbacks, conditional encryption, unavailable dependency scans, unverified remote history, and untested live runtime. Keep deployment limited to controlled staging until these are resolved.
 
 ---
 
 **Report Generated:** December 11, 2026
 **Auditor:** Security review performed with AI-assisted tooling and manual verification
-**Contact:** Internal security team
+**Contact:** Repository maintainer
