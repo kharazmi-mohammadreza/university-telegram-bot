@@ -10,9 +10,9 @@
 
 ## Executive Summary
 
-This report documents a comprehensive security audit of the University Smart Helpdesk Bot, a Telegram bot that calculates salary/benefits for university staff and faculty, provides FAQ answers, and handles question workflows.
+This report documents a scoped security review of the University Smart Helpdesk Bot, a Telegram bot that provides FAQ and configurable calculation workflows. The review does not constitute a comprehensive audit or production penetration test.
 
-**Bottom line:** No critical or high-severity vulnerabilities were found in the application code. The bot implements defense-in-depth security controls including parameterized queries, input allowlisting, field-level encryption, PII redaction, rate limiting, and persistent FSM storage. All mandatory security requirements have been implemented, tested, and verified with real evidence.
+**Bottom line:** Historical static and dynamic checks recorded no Critical/High findings within their documented scope. This does not establish that the full application is vulnerability-free. Admin callback handlers, external dependency scans, and live Telegram runtime remain outside scope. Encryption is active only when `DATABASE_ENCRYPTION_KEY` is configured. The 22 test functions currently present have not been rerun as part of this review.
 
 ---
 
@@ -77,7 +77,7 @@ This report documents a comprehensive security audit of the University Smart Hel
 
 ### Scan Configuration
 - **Tool:** OWASP ZAP 2.17.1 (headless daemon, WSL Kali Linux)
-- **Target:** Local HTTP harness (`zap_harness.py`) reproducing the bot's exact input-handling pipeline
+- **Target:** Synthetic local HTTP harness (`zap_harness.py`) intended to exercise selected input-handling logic; it is not the live Telegram bot or its production API transport.
 - **Endpoints Scanned:** `GET /`, `GET /api/health`, `GET /api/faq?q=...`, `GET /api/question/<id>?user_id=...`, `POST /api/question`
 - **Policy:** Default Policy, `inScopeOnly=false`
 - **Fix Applied:** JVM launched with `-Djava.awt.headless=true` to resolve `NoClassDefFoundError: ScanPanel`
@@ -93,7 +93,7 @@ This report documents a comprehensive security audit of the University Smart Hel
 
 ### Key Assessment
 
-> **No code-level vulnerabilities found.** The three Medium findings apply only to the synthetic HTTP transport of the test harness — the production bot uses Telegram long-polling (no HTTP server, no browser-rendered forms). They are hardening notes for any future web front-end, not defects in the current bot.
+> The recorded harness scan did not identify exploitable issues in the tested paths. The three Medium findings apply to the synthetic HTTP transport, not to the Telegram long-polling transport. This result is limited to the harness and does not prove that the entire bot is free of vulnerabilities.
 
 **Evidence Files:**
 - `security_audit/EVIDENCE/zap/zap_report.html` — Full ZAP HTML report (50 KB)
