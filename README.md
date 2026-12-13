@@ -174,7 +174,7 @@ DATABASE_ENCRYPTION_KEY=
 ### 🛡️ Security Audit (Phases 0–17)
 This project completed a phased security mission. All evidence is in [`security_audit/`](security_audit/). **Full consolidated report:** [`SECURITY_REPORT.md`](security_audit/SECURITY_REPORT.md)
 - **Status:** ✅ **READY FOR STAGING (open items documented)**
-- **Tests:** 22/22 passing (`python run_tests.py`)
+- **Tests:** 22 test functions are present in the repository; the latest run result should be verified with `python run_tests.py` before relying on a passing claim.
 - **Bandit:** 0 findings (1,351 LOC scanned)
 - **OWASP ZAP 2.17.1:** active dynamic scan executed — **21 alerts, 0 High/Critical** (no SQLi/CMD/XSS/auth bypass)
 - **Encryption:** Fernet on `questions.body` & `feedback.comment` (`enc:v1:` prefix)
