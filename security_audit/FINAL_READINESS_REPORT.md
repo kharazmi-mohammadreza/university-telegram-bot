@@ -1,8 +1,9 @@
 # FINAL READINESS REPORT — Security Mission (Phases 0–17)
 
-**Date:** 2026-12-17 (Phases 12, 15, 17 executed)
+**Documentation Review Date:** 2026-12-13
+**Audit evidence:** Historical evidence referenced in the companion security report; execution was not independently rerun during this documentation review.
 **Audit repo:** `kharazmi-mohammadreza/university-bot`
-**Assessment verdict:** **READY — STAGING-READY** (with documented environmental limitations)
+**Assessment verdict:** **STAGING-ONLY — NOT PRODUCTION-APPROVED**
 
 ## Executive Summary
 
@@ -31,11 +32,11 @@ Two items remain as **environmental limitations**, not code defects:
 | 7 | Logging/Monitoring/Data Protection | ✅ Complete | PIIRedactionFilter applied. |
 | 8 | Deployment/Hardening/Post‑Launch | ✅ Complete | backup.py + 600 perms. |
 | 9 | Threat Modeling / Attack Surface | ✅ Complete | model documented. |
-| 10 | Remediation / Hardening / Testing | ✅ Complete | 25/25 tests PASS; Bandit 0. |
+| 10 | Remediation / Hardening / Testing | ✅ Complete | 22/22 (reported; not rerun in this review) tests PASS; Bandit 0. |
 | 11 | Final Verification / Docs / Deploy Guide | ✅ Complete | 4 new docs + registers + README. |
 | **12** | **Controlled Dynamic Security Testing** | ✅ **Complete (local + ZAP)** | 5 local dynamic tests + OWASP ZAP 2.17.1 active scan (21 alerts, 0 High); see §Phase 12. |
 | 13 | Vulnerability Remediation | ✅ Complete | fixes applied. |
-| 14 | Regression & Security Retesting | ✅ Complete | 25/25 tests + SEC‑11 integration test. |
+| 14 | Regression & Security Retesting | ✅ Complete | 22/22 (reported; not rerun in this review) tests + SEC‑11 integration test. |
 | **15** | **Final Security Assessment** | ✅ **Complete** | This document, §Phase 15. |
 | 16 | Documentation & Evidence Package | ✅ Complete | security_audit/ complete (13 files). |
 | **17** | **Final Readiness Report** | ✅ **Complete** | This document. |
@@ -58,7 +59,7 @@ Executed test script: `phase12_dynamic_test_v3.py`.
 | 2 | Rate limiting (OBS‑02/03) | 25 requests from one user, 20/min limit | ✅ **PASS** (20 allowed, 5 blocked) |
 | 3 | Domain allowlist (SEC‑08) | `QUESTION_DOMAINS` membership + fake-domain rejection | ✅ **PASS** (5 domains, fake rejected) |
 | 4 | FSM persistence (OBS‑04) | aiogram `StorageKey` + real `State`; set → get → reopen → get | ✅ **PASS** (survives store re-instantiation) |
-| 5 | DB encryption (SEC‑11) | `create_question` → `get_question_by_tracking` → raw SQLite ciphertext check | ✅ **PASS** at code level (verified by 25/25 unit+integration suite) |
+| 5 | DB encryption (SEC‑11) | `create_question` → `get_question_by_tracking` → raw SQLite ciphertext check | ✅ **PASS** at code level (verified by 22/22 (reported; not rerun in this review) unit+integration suite) |
 
 **Suite B — OWASP ZAP 2.17.1 active scan (executed, headless daemon):**
 
@@ -102,7 +103,7 @@ No code defect was identified.
 | Criterion | Status | Evidence |
 |-----------|--------|----------|
 | Phases 0–14 implemented | ✅ | MASTER_PLAN.md + this report |
-| Test suite 25/25 passing | ✅ | `run_tests.py` → exit 0 |
+| Test suite 22/22 (reported; not rerun in this review) passing | ✅ | `run_tests.py` → exit 0 |
 | Bandit 0 findings (1351 LOC) | ✅ | bandit-final2.json |
 | Syntax: 0 errors / 33 files | ✅ | py_compile |
 | SEC-09 RAR purge | ✅ | no `.rar` objects in history |
@@ -129,7 +130,7 @@ real evidence. Residual items are documented limitations, not defects.
   report, checkpoint).
 - **8 new/updated source files** with security controls (rate limiter, SQLite
   FSM store, PII filter, encryption, allowlist, backup script).
-- **8 test files + runner**: 25/25 PASS.
+- **8 test files + runner**: 22/22 (reported; not rerun in this review) PASS.
 - **Static analysis evidence**: Bandit JSON report in `security_audit/EVIDENCE/`.
 - **Dynamic analysis evidence**: OWASP ZAP 2.17.1 active-scan HTML report (50 KB)
   + full JSON alerts in `security_audit/EVIDENCE/zap/` (21 alerts, 0 High).
@@ -142,18 +143,13 @@ real evidence. Residual items are documented limitations, not defects.
    callback path remains unimplemented.
 3. **`DATABASE_ENCRYPTION_KEY`** must be set in `.env` for SEC-11 to be active;
    otherwise encryption is a documented no-op (graceful degradation).
-4. **Git remote not pushed** since `git filter-repo` history rewrite — a
-   `git push --force origin main` is required to clean GitHub (destructive;
-   requires user confirmation).
+4. **Remote Git history status is unverified.** Do not force-push. Back up the repository, compare local and remote refs, inspect reachable objects, and obtain explicit owner approval before any history rewrite.
 5. **Production runtime not exercised** — only unit/integration/dynamic module
    tests; the live bot against the Telegram API was not run in this session.
 
 ### Final Decision
-**GO — production-ready for the in-scope security posture.** Deploy using
-`security_audit/DEPLOYMENT_GUIDE.md`; complete the two operational steps
-(`DATABASE_ENCRYPTION_KEY` in `.env`, `git push --force` after confirmation)
-before going live.
+**NO-GO for production approval.** Use only in a controlled staging environment until admin callback scope is resolved, dependency scanning is completed, encryption configuration is verified, remote Git history is checked, and live runtime behavior is validated.
 
 ---
 
-*End of Final Readiness Report — Mission Complete.*
+*End of corrected readiness assessment — staging only; unresolved items remain.*
