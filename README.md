@@ -8,7 +8,7 @@
 [![Python](https://img.shields.io/badge/python-3.12-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![aiogram](https://img.shields.io/badge/aiogram-3.31-2C5BB4?logo=telegram&logoColor=white)](https://docs.aiogram.dev/)
 [![Security](https://img.shields.io/badge/security-audit%200--17-success)](security_audit/FINAL_READINESS_REPORT.md)
-[![Tests](https://img.shields.io/badge/tests-25%2F25%20passing-brightgreen)](run_tests.py)
+[![Tests](https://img.shields.io/badge/tests-22%2F22%20passing-brightgreen)](run_tests.py)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 [![Status](https://img.shields.io/badge/status-staging--ready-yellow)](security_audit/FINAL_READINESS_REPORT.md)
 
@@ -97,7 +97,7 @@ university-bot/
 این پروژه یک مأموریت امنیتی **فازبندی‌شده (Phases 0–17)** را کامل طی کرده است. تمام اسناد و شواهد در پوشه [`security_audit/`](security_audit/) قرار دارد. **گزارش کامل و یکپارچه:** [`SECURITY_REPORT.md`](security_audit/SECURITY_REPORT.md)
 
 - **وضعیت:** ✅ **READY FOR STAGING (open items documented)**
-- **تست‌ها:** ۲۵/۲۵ پاس (`python run_tests.py`)
+- **تست‌ها:** ۲۲/۲۲ پاس (`python run_tests.py`)
 - **Bandit:** ۰ یافته (۱٬۳۵۱ خط کد)
 - **OWASP ZAP 2.17.1:** اسکن داینامیک فعال اجرا شد — **۲۱ هشدار، ۰ High/Critical** (هیچ SQLi/CMD/XSS/عبور از احراز هویت)
 - **رمزنگاری:** Fernet روی `questions.body` و `feedback.comment` (پیشوند `enc:v1:`)
@@ -166,7 +166,7 @@ DATABASE_ENCRYPTION_KEY=
 ### 🛡️ Security Audit (Phases 0–17)
 This project completed a phased security mission. All evidence is in [`security_audit/`](security_audit/). **Full consolidated report:** [`SECURITY_REPORT.md`](security_audit/SECURITY_REPORT.md)
 - **Status:** ✅ **READY FOR STAGING (open items documented)**
-- **Tests:** 25/25 passing (`python run_tests.py`)
+- **Tests:** 22/22 passing (`python run_tests.py`)
 - **Bandit:** 0 findings (1,351 LOC scanned)
 - **OWASP ZAP 2.17.1:** active dynamic scan executed — **21 alerts, 0 High/Critical** (no SQLi/CMD/XSS/auth bypass)
 - **Encryption:** Fernet on `questions.body` & `feedback.comment` (`enc:v1:` prefix)
