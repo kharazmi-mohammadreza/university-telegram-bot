@@ -190,7 +190,7 @@ See `security_audit/DEPLOYMENT_GUIDE.md` for full deployment instructions.
 
 ## Conclusion
 
-**VERDICT: ACCEPTED — STAGING-READY FOR PRODUCTION**
+**VERDICT: STAGING-READY — open items documented, not production-approved**
 
 All mandatory in-scope security requirements have been implemented, tested (static + unit + integration + dynamic), and verified with real evidence. The bot demonstrates a solid security posture for its threat model:
 
