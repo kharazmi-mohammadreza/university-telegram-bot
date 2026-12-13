@@ -8,7 +8,7 @@
 [![Python](https://img.shields.io/badge/python-3.12-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![aiogram](https://img.shields.io/badge/aiogram-3.31-2C5BB4?logo=telegram&logoColor=white)](https://docs.aiogram.dev/)
 [![Security](https://img.shields.io/badge/security-audit%200--17-success)](security_audit/FINAL_READINESS_REPORT.md)
-[![Tests](https://img.shields.io/badge/tests-22%2F22%20passing-brightgreen)](run_tests.py)
+[![Tests](https://img.shields.io/badge/tests-22%20functions%20listed-blue)](run_tests.py)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 [![Status](https://img.shields.io/badge/status-staging--ready-yellow)](security_audit/FINAL_READINESS_REPORT.md)
 
