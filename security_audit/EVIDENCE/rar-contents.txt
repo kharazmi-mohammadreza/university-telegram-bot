@@ -1,5 +1,5 @@
 # RAR archive contents (filenames only, UnRAR lb) — Date: Sat, Dec  5, 2026  7:28:28 PM
-===== RAG/KNTU-bot complete 1.rar =====
+===== RAG/University-bot complete 1.rar =====
 .env
 .env.example
 .gitignore
@@ -49,9 +49,9 @@ app\__pycache__\__init__.cpython-314.pyc
 data\helpdesk.db
 RAG\faculty_salary.py
 RAG\faq_structured.json
-RAG\KNTU-bot.rar
-RAG\KNTU-bot1.rar
-RAG\KNTU-bot2.rar
+RAG\University-bot.rar
+RAG\University-bot1.rar
+RAG\University-bot2.rar
 RAG\staff_salary.py
 RAG\__pycache__\faculty_salary.cpython-312.pyc
 RAG\__pycache__\faculty_salary.cpython-314.pyc
@@ -75,7 +75,7 @@ app
 data
 docs
 RAG
-===== RAG/KNTU-bot.rar =====
+===== RAG/University-bot.rar =====
 app\config.py
 app\db\database.py
 app\db\__init__.py
@@ -147,7 +147,7 @@ data
 docs
 RAG
 tests
-===== RAG/KNTU-bot1.rar =====
+===== RAG/University-bot1.rar =====
 .env
 .env.example
 .gitignore
@@ -204,7 +204,7 @@ app\__pycache__
 app
 data
 docs
-===== RAG/KNTU-bot2.rar =====
+===== RAG/University-bot2.rar =====
 .env
 .env.example
 .gitignore
@@ -254,8 +254,8 @@ app\__pycache__\__init__.cpython-314.pyc
 data\helpdesk.db
 RAG\faculty_salary.py
 RAG\faq_structured.json
-RAG\KNTU-bot.rar
-RAG\KNTU-bot1.rar
+RAG\University-bot.rar
+RAG\University-bot1.rar
 RAG\staff_salary.py
 RAG\__pycache__\faculty_salary.cpython-312.pyc
 RAG\__pycache__\faculty_salary.cpython-314.pyc

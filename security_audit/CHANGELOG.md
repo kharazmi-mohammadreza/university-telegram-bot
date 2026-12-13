@@ -2,7 +2,7 @@
 
 ### Added
 - Phase 12: Controlled dynamic security testing executed locally (PII redaction filter, rate limit, domain allowlist, SQLite FSM storage, DB encryption round-trip). OWASP ZAP unavailable in env (documented limitation).
-- Phase 15: Final security assessment with risk matrix update (R-01…R-15) and APPROVED verdict.
+- Phase 15: Final security assessment with risk matrix update (R-01…R-15) and STAGING-READY verdict.
 - Phase 16: Documentation & evidence package closure (13 docs in security_audit/, bandit-final2.json in security_audit/EVIDENCE/).
 - Phase 17: Final Readiness Report rewritten (security_audit/FINAL_READINESS_REPORT.md) with phase completion snapshot, dynamic test evidence, and known limitations.
 

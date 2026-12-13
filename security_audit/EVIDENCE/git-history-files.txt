@@ -26,9 +26,9 @@ app/utils/logger.py
 LICENSE
 RAG/faculty_salary.py
 RAG/faq_structured.json
-RAG/KNTU-bot.rar
-RAG/KNTU-bot1.rar
-RAG/KNTU-bot2.rar
+RAG/University-bot.rar
+RAG/University-bot1.rar
+RAG/University-bot2.rar
 RAG/staff_salary.py
 README.md
 requirements.txt

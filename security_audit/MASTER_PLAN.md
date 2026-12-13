@@ -138,7 +138,7 @@ This document outlines the complete security audit mission for the University Sm
 - [x] Summary generated in FINAL_READINESS_REPORT.md.
 - [x] Remediated findings listed in CHANGELOG.md and TEST_REGISTER.md.
 - [x] Documented remaining risks and limitations (R-11, external tool absence).
-- [x] Certification readiness assessment provided (READY — APPROVED verdict in FINAL_READINESS_REPORT.md).
+- [x] Certification readiness assessment provided (READY — STAGING-READY verdict in FINAL_READINESS_REPORT.md).
 
 ## Acceptance Criteria (Mission Complete)
 - [ ] All phases 0-17 completed with documented evidence.

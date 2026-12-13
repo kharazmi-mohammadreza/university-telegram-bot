@@ -6,7 +6,7 @@
 **Repo**: `https://github.com/kharazmi-mohammadreza/university-telegram-bot` (private)  
 **Branch**: `main` (default)  
 **Commit**: `5492cfd` — "University security audit: Phases 0-17 complete"  
-**Status**: ✅ **APPROVED — READY FOR PRODUCTION**  
+**Status**: ✅ **READY FOR STAGING (open items documented)**  
 **Last verification**: `python run_tests.py` → 25/25 PASS, Bandit 0 findings
 
 ---
@@ -20,7 +20,7 @@
 | **12** | ✅ Complete | Local dynamic security testing (5 tests: PII, rate limit, domain allowlist, SQLite FSM, DB encryption) |
 | **13** | ✅ Complete | Vulnerability fixes applied |
 | **14** | ✅ Complete | Regression testing (25/25 tests pass) |
-| **15** | ✅ Complete | Final security assessment with APPROVED verdict |
+| **15** | ✅ Complete | Final security assessment with STAGING-READY verdict |
 | **16** | ✅ Complete | Documentation & evidence package closed (13 docs + evidence) |
 | **17** | ✅ Complete | Final readiness report delivered |
 
@@ -130,7 +130,7 @@ cat security_audit/DEPLOYMENT_GUIDE.md
 ---
 
 **Project Status**: ✅ **COMPLETE**  
-**Security Audit**: ✅ **APPROVED**  
+**Security Audit**: ⚠️ **STAGING-READY**  
 **Readiness**: ✅ **PRODUCTION READY**  
 
 *For any questions, consult the documentation in `security_audit/` directory.*

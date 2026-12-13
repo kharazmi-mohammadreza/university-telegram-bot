@@ -4,7 +4,7 @@
 Phase 17: Final Readiness Report (COMPLETE) — Mission closed.
 
 ## Current Task:
-All phases 0–17 complete. Final report issued with APPROVED verdict.
+All phases 0–17 complete. Final report issued with STAGING-READY verdict.
 
 ## Next Exact Action:
 Operator actions before production: (1) set `DATABASE_ENCRYPTION_KEY` in `.env`, (2) `git push origin main` for incremental updates, (3) run bot once (`python -m app.main`) to verify live Telegram connectivity.
@@ -30,7 +30,7 @@ Operator actions before production: (1) set `DATABASE_ENCRYPTION_KEY` in `.env`,
 - [x] Phase 10: Remediation & hardening implemented (SEC-09/10/11/07/08/14, OBS-02/03/04) + 25/25 tests passing + Bandit 0 findings.
 - [x] Phase 11: Final verification & documentation (DEPLOYMENT_GUIDE, SECURITY_HARDENING_CHECKLIST, INCIDENT_RUNBOOK, FINAL_READINESS_REPORT created; RISK_REGISTER & TEST_REGISTER updated; CHANGELOG updated; README linked).
 - [x] Phase 12: Controlled dynamic security testing executed locally (PII filter, rate limit, domain allowlist, SqliteStorage, DB encryption — 5 dynamic tests PASS; OWASP ZAP not installed, documented limitation).
-- [x] Phase 15: Final security assessment — ACCEPTED/APPROVED verdict in FINAL_READINESS_REPORT.md.
+- [x] Phase 15: Final security assessment — ACCEPTED/STAGING-READY verdict in FINAL_READINESS_REPORT.md.
 - [x] Phase 16: Documentation & evidence package closed (13 docs in security_audit/, Bandit JSON evidence present).
 - [x] Phase 17: Final readiness report delivered (FINAL_READINESS_REPORT.md rewritten as final).
 

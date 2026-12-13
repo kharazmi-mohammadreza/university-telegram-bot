@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-17 (Phases 12, 15, 17 executed)
 **Audit repo:** `kharazmi-mohammadreza/university-bot`
-**Assessment verdict:** **READY — APPROVED** (with documented environmental limitations)
+**Assessment verdict:** **READY — STAGING-READY** (with documented environmental limitations)
 
 ## Executive Summary
 
@@ -116,7 +116,7 @@ No code defect was identified.
 | OWASP ZAP active scan (executed) | ✅ | 21 alerts, 0 High; `EVIDENCE/zap/` |
 
 ### Verdict
-**ACCEPTED — APPROVED.** All mandatory in-scope security requirements are
+**ACCEPTED — STAGING-READY.** All mandatory in-scope security requirements are
 implemented, tested (static + unit + integration + dynamic) and verified with
 real evidence. Residual items are documented limitations, not defects.
 
