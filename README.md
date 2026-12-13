@@ -2,8 +2,8 @@
 
 # 🎓 University Smart Helpdesk Bot — ربات هوشمند پشتیبانی دانشگاه
 
-**ربات پاسخگو و محاسبه‌گر حقوق برای اعضای هیئت علمی و کارمندان دانشگاه**
-*Salary & FAQ assistant for University faculty and staff — built on Telegram*
+**دستیار مستقل پرسش‌وپاسخ و محاسبات اداری برای مؤسسات آموزش عالی**
+*Independent salary-information & FAQ assistant for higher-education workflows — Telegram messenger*
 
 [![Python](https://img.shields.io/badge/python-3.12-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![aiogram](https://img.shields.io/badge/aiogram-3.31-2C5BB4?logo=telegram&logoColor=white)](https://docs.aiogram.dev/)
@@ -19,7 +19,7 @@
 ## 🇮🇷 فارسی
 
 ### معرفی
-ربات **University Smart Helpdesk** یک دستیار هوشمند پیام‌رسان **تلگرام** برای دانشگاه است. این ربات حقوق و مزایای **اعضای غیرهیئت علمی (کارمندان)** و **اعضای هیئت علمی** را بر اساس فرمول مصوب محاسبه می‌کند و به سوالات متداول پاسخ می‌دهد.
+**University Smart Helpdesk** یک پروژه مستقل و قابل توسعه برای ارائه خدمات پرسش‌وپاسخ و محاسبات اداری در محیط‌های آموزش عالی است که از طریق پیام‌رسان **تلگرام** ارائه می‌شود. این ربات حقوق و مزایای **اعضای غیرهیئت علمی (کارمندان)** و **اعضای هیئت علمی** را بر اساس فرمول مصوب محاسبه می‌کند و به سوالات متداول پاسخ می‌دهد.
 
 > ساخته‌شده با [aiogram 3](https://docs.aiogram.dev/) و سازگار با API تلگرام (`https://api.telegram.org`).
 
@@ -187,13 +187,20 @@ See [`SECURITY_REPORT.md`](security_audit/SECURITY_REPORT.md), [`FINAL_READINESS
 ---
 
 ## 🧮 Salary Calculation / محاسبه حقوق
-The bot includes a configurable calculation engine. Its sample parameters are not an official payroll source and must be independently validated before any real-world use. Do not publish institution-specific rules or source spreadsheets without explicit authorization.
+The configurable calculation engine uses figures and parameters drawn from publicly issued government laws, resolutions, and circulars. Each value should be traceable to its source, effective date, and scope, and checked against the latest applicable official publication before operational use.
 
-این پروژه یک موتور محاسباتی قابل پیکربندی دارد. پارامترهای نمونه، مرجع رسمی پرداخت حقوق نیستند و پیش از هر استفاده واقعی باید مستقلاً اعتبارسنجی شوند. قواعد داخلی یا فایل‌های منبع سازمانی را بدون مجوز صریح منتشر نکنید.
+موتور محاسباتی قابل پیکربندی پروژه از ارقام و پارامترهای مندرج در قوانین، تصویب‌نامه‌ها و بخشنامه‌های عمومیِ منتشرشده از سوی مراجع دولتی استفاده می‌کند. برای هر مقدار باید مرجع، تاریخ اجرا و دامنه شمول مشخص باشد و پیش از استفاده عملی با آخرین ابلاغیه‌های معتبر تطبیق داده شود.
 
 ## ⚠️ Disclaimer / سلب مسئولیت
-اعداد محاسبه‌شده **تخمینی** است و ممکن است با احکام واقعی تفاوت داشته باشد. برای اطلاعات قطعی به امور اداری/مالی دانشگاه مراجعه کنید.
-*Calculated figures are estimates and may differ from real payroll. Consult the university's administrative/finance office for definitive values.*
+خروجی محاسبات بر اساس داده‌ها و مقررات عمومیِ درج‌شده در نسخه مورد استفاده است و ممکن است به‌دلیل تفاوت شرایط فردی، تغییر مقررات یا ابلاغیه‌های جدید با حکم نهایی متفاوت باشد. مرجع نهایی، آخرین مقررات لازم‌الاجرا و مرجع اداری/مالی ذی‌صلاح است.
+*Results depend on the public rules and parameter version in use. Individual circumstances and later amendments may change the result; consult the applicable authority for a definitive determination.*
+
+
+## Project Independence / استقلال پروژه
+
+**English:** An independent higher-education helpdesk project developed under **XWORAZMI**. It is not affiliated with, sponsored by, or officially endorsed by any specific university.
+
+**فارسی:** یک پروژه مستقل میز خدمت و دستیار هوشمند برای محیط‌های آموزش عالی، توسعه‌یافته تحت برند **XWORAZMI**؛ بدون وابستگی، حمایت یا تأیید رسمی از سوی دانشگاه مشخص.
 
 ## 📄 License
 Distributed under the **MIT** License — see [`LICENSE`](LICENSE).
